@@ -1,4 +1,14 @@
-This is a forked repository of the Action Streams plugin to support Movable Type 5.×. Please also refer to the original [[markpasc’s mt-plugin-action-streams wiki|http://github.com/markpasc/mt-plugin-action-streams]] for more information.
-
-# Release Notes
-* [[Release 2010-05-26|release-2010-05-26]]
+## Template Tag Reference (Japanese)
+* [MTStreamActionDate](tags/MTStreamActionDate)
+* [MTStreamAction](tags/MTStreamAction)
+* [MTStreamActionTitle](tags/MTStreamActionTitle)
+* [MTOtherProfileVar](tags/MTOtherProfileVar)
+* [MTStreamActionThumbnailURL](tags/MTStreamActionThumbnailURL)
+* [MTStreamActionVar](tags/MTStreamActionVar)
+* [MTStreamActionModifiedDate](tags/MTStreamActionModifiedDate)
+* [MTStreamActionID](tags/MTStreamActionID)
+* [MTOtherProfiles](tags/MTOtherProfiles)
+* [MTStreamActionTags](tags/MTStreamActionTags)
+* [MTStreamActionRollup](tags/MTStreamActionRollup)
+* [MTActionStreams](tags/MTActionStreams)
+* [MTProfileServices](tags/MTProfileServices)
